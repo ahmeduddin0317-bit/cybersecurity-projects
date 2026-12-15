@@ -26,3 +26,12 @@ I have developed these beginner-level Python projects to practice cybersecurity 
 
 ## About Me
 I am learning Digital Forensics and Cyber Security and building practical projects to improve my skills.
+## Project Screenshots
+
+### 1. Python Security Log Analyzer
+
+![Security Log Analyzer](Screenshot%202026-12-15%20105804.png)
+
+### 2. File Integrity Monitoring System
+
+![File Integrity Monitor](Screenshot%202026-12-15%20110118.png)
